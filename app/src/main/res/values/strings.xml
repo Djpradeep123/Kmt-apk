@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">KMT WORKSPACE</string>
+    <string name="admin_description">Manages apps inside this Work Profile only.</string>
+</resources>
